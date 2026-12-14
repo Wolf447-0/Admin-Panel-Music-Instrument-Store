@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="org.musicstore.LoginController">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24"/>
+    </padding>
+
+    <VBox spacing="10" alignment="CENTER" maxWidth="320">
+        <Label text="Вход" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+        <Label text="Имя пользователя"/>
+        <TextField fx:id="usernameField" promptText="Введите логин"/>
+
+        <Label text="Пароль"/>
+        <PasswordField fx:id="passwordField" promptText="Введите пароль"/>
+
+        <Button fx:id="loginButton" text="Войти" onAction="#onLoginClick" maxWidth="Infinity"/>
+
+        <Label fx:id="errorLabel" textFill="CRIMSON"/>
+    </VBox>
+</StackPane>
+
